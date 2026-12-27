@@ -1,0 +1,39 @@
+{
+  "name": "live-island-studio",
+  "description": "Interactive multi-vendor Live Activity & Dynamic Island sandbox (Xiaomi Super Island / vivo Atomic Island / Huawei Live View / OPPO Fluid Cloud / iOS Live Activity) with CJK truncation stress-tester, payload/cURL generator & 25+ compliance rules.",
+  "license": "LicenseRef-MITNC-1.0",
+  "homepage": "https://pandaymx.github.io/live-island-studio/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pandaymx/live-island-studio.git"
+  },
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "vite --port 5220 --host",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5220 --host",
+    "test": "bun test",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write ."
+  },
+  "dependencies": {
+    "lucide-react": "^1.59.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.11",
+    "@types/bun": "^1.5.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.4.4"
+  }
+}
